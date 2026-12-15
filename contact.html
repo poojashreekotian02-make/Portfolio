@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Poojashree</title>
+<meta name="description" content="Contact Poojashree by email, phone or message form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html"><span>P</span>Poojashree</a>
+  <button class="menu-btn" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+  <nav aria-label="Main"><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="biodata.html">Bio-data</a></li>
+    <li><a href="contact.html" aria-current="page">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<div class="page-head"><div class="wrap">
+  <h1>Contact</h1>
+  <p>Open to internships, projects and learning opportunities.</p>
+</div></div>
+
+<main><div class="wrap">
+  <div class="contact-list">
+    <div class="card"><span class="label">Email</span><p><a href="mailto:poojashree.24cs099@sode-edu.in">poojashree.24cs099@sode-edu.in</a></p></div>
+    <div class="card"><span class="label">Phone</span><p><a href="tel:+919606894428">+91 96068 94428</a></p></div>
+  </div>
+
+  <section class="section">
+    <h2>Send a message</h2>
+    <div class="card">
+      <form id="contact">
+        <label for="name">Your name</label>
+        <input id="name" autocomplete="name" required>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="5" required></textarea>
+        <button class="btn" type="submit">Open in email app</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</div></main>
+
+<footer><div class="wrap">&copy; <span id="year"></span> Poojashree. All rights reserved.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
